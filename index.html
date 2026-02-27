@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise For You 💛</title>
+    <!-- Modern rounded font for cuteness -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Intro Screen -->
+    <div class="intro-screen" id="introScreen">
+        <h1 class="intro-text">HELLO CAO SON NHAT 🍦</h1>
+    </div>
+
+    <!-- Decorative Elements (Dinos) -->
+    <div class="decorations">
+        <!-- Top left dinos -->
+        <div class="dino-cluster top-left">
+            <div class="dino d1">🦕</div>
+            <div class="dino d2">🐊</div>
+            <div class="dino d3">🦖</div>
+        </div>
+        <!-- Bottom right dinos -->
+        <div class="dino-cluster bottom-right">
+            <div class="dino d4">🐊</div>
+            <div class="dino d5">🐊</div>
+            <div class="dino d6">🦕</div>
+        </div>
+        <!-- Floating creatures -->
+        <div class="floating-creature p1">🦖</div>
+        <div class="floating-creature p2">🦕</div>
+        <div class="floating-creature p3">🦕</div>
+    </div>
+
+    <!-- Main App Wrapper (Hidden initially) -->
+    <div class="wrapper hidden" id="mainWrapper">
+
+        <div class="instruction" id="instructionText">
+            Click the box to open! 🎁
+        </div>
+
+        <!-- The interactive gift box -->
+        <div class="gift-box" id="giftBox">
+            <div class="box-shadow"></div>
+
+            <div class="box-body">
+                <div class="box-pattern"></div>
+                <div class="ribbon-vertical"></div>
+                <div class="ribbon-horizontal"></div>
+                <div class="box-tag">To: Nhat 💛</div>
+            </div>
+
+            <div class="lid">
+                <div class="lid-pattern"></div>
+                <div class="ribbon-vertical"></div>
+                <div class="ribbon-horizontal"></div>
+                <!-- Premium Box bow -->
+                <div class="premium-bow">
+                    <div class="loop loop-left"></div>
+                    <div class="loop loop-right"></div>
+                    <div class="center-knot"></div>
+                    <div class="tail tail-left"></div>
+                    <div class="tail tail-right"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- The hidden message card -->
+        <div class="message-card" id="messageCard">
+            <div class="card-icon">🥺🍦</div>
+            <h1>Hello baby!</h1>
+            <h2>Do you love me?</h2>
+            <div class="buttons">
+                <button class="btn yes-btn" id="yesBtn">Yes! 💖</button>
+                <button class="btn no-btn" id="noBtn">No... 😢</button>
+            </div>
+        </div>
+
+        <!-- Success message -->
+        <div class="success-screen" id="successScreen">
+            <h1 class="glow-text">I love you too!</h1> 🥰🧡
+            <p>You made my day bright like the sun ☀️</p>
+            <div class="hearts-container" id="heartsContainer"></div>
+        </div>
+    </div>
+
+    <!-- Magical confetti library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
